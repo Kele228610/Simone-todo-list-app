@@ -1,0 +1,13 @@
+# Node
+node_modules/
+npm-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend data (so your local json DB doesn't get pushed if you want)
+backend/data/todos.json
+
+# VS Code workspace
+.vscode/
